@@ -5,39 +5,45 @@ customization:
   modified_time: "Mon May 25 15:37:24 2026"
   rime_version: 1.13.1
 patch:
-  style:
-    color_scheme: succulent_plant
-    font_face: "霞鹜文楷"
-    font_point: 14
-    horizontal: true
-    fullscreen: false
-    inline_preedit: true
-    preedit_type: composition
-    display_tray_icon: true
-    label_format: '%s'
-    layout:
-      min_width: 100
-      min_height: 0
-      border_width: 1
-      margin_x: 5
-      margin_y: 5
-      spacing: 10
-      candidate_spacing: 10
-      hilite_spacing: 5
-      hilite_padding: 3
-      round_corner: 10
-  preset_color_schemes/succulent_plant:
-    name: simple
-    author: zzh
-    back_color: '0xffffff'
-    border_color: '0xc8dad9'
-    text_color: '0xffffff'
-    hilited_text_color: '0xffffff'
-    hilited_back_color: '0xc95d2f'
-    hilited_comment_text_color: '0xffffff'
-    hilited_candidate_text_color: '0xffffff'
-    hilited_candidate_back_color: '0xc95d2f'
-    hilited_label_color: '0xffffff'
-    candidate_text_color: '0x424242'
-    comment_text_color: '0x000000'
-    label_color: '0x7d7d7d'
+  style/color_scheme: clean_white
+  style/horizontal: true
+  style/inline_preedit: true
+  style/font_face: "霞鹜文楷"
+  style/font_point: 14
+  style/label_font_face: "霞鹜文楷"
+  style/label_font_point: 14
+  style/comment_font_point: 10
+  style/fullscreen: false
+  style/preedit_type: composition
+  style/display_tray_icon: true
+  style/label_format: '%s'
+  style/layout/border_width: 1
+  style/layout/margin_x: 7
+  style/layout/margin_y: 7
+  style/layout/min_width: 50
+  style/layout/min_height: 0
+  style/layout/spacing: 10
+  style/layout/candidate_spacing: 12
+  style/layout/hilite_spacing: 5
+  style/layout/hilite_padding: 3
+  style/layout/round_corner: 10
+  style/layout/align_type: bottom
+  style/layout/corner_radius: 6
+  style/layout/hilited_corner_radius: 6
+  style/layout/shadow_radius: 7
+  style/layout/shadow_offset_x: 0
+  style/layout/shadow_offset_y: 2
+  "preset_color_schemes/clean_white":
+    name: 簡約白
+    author: Chongyu Zhu
+    text_color: 0x808080
+    label_color: 0x888888
+    border_color: 0x2F000000
+    hilited_text_color: 0x000000
+    candidate_text_color: 0x000000
+    comment_text_color: 0x808080
+    back_color: 0xeeeeee
+    hilited_candidate_label_color: 0xa0c98915
+    hilited_candidate_text_color: 0xc98915
+    hilited_candidate_back_color: 0xeeeeee
+    shadow_color: 0x4F000000
