@@ -2,48 +2,7 @@ customization:
   distribution_code_name: Weasel
   distribution_version: 0.17.4
   generator: "Weasel::UIStyleSettings"
-  modified_time: "Mon May 25 15:37:24 2026"
+  modified_time: "Mon May 25 16:50:26 2026"
   rime_version: 1.13.1
 patch:
-  style/color_scheme: clean_white
-  style/horizontal: true
-  style/inline_preedit: true
-  style/font_face: "霞鹜文楷"
-  style/font_point: 14
-  style/label_font_face: "霞鹜文楷"
-  style/label_font_point: 14
-  style/comment_font_point: 10
-  style/fullscreen: false
-  style/preedit_type: composition
-  style/display_tray_icon: true
-  style/label_format: '%s'
-  style/layout/border_width: 1
-  style/layout/margin_x: 7
-  style/layout/margin_y: 7
-  style/layout/min_width: 50
-  style/layout/min_height: 0
-  style/layout/spacing: 10
-  style/layout/candidate_spacing: 12
-  style/layout/hilite_spacing: 5
-  style/layout/hilite_padding: 3
-  style/layout/round_corner: 10
-  style/layout/align_type: bottom
-  style/layout/corner_radius: 6
-  style/layout/hilited_corner_radius: 6
-  style/layout/shadow_radius: 7
-  style/layout/shadow_offset_x: 0
-  style/layout/shadow_offset_y: 2
-  "preset_color_schemes/clean_white":
-    name: 簡約白
-    author: Chongyu Zhu
-    text_color: 0x808080
-    label_color: 0x888888
-    border_color: 0x2F000000
-    hilited_text_color: 0x000000
-    candidate_text_color: 0x000000
-    comment_text_color: 0x808080
-    back_color: 0xeeeeee
-    hilited_candidate_label_color: 0xa0c98915
-    hilited_candidate_text_color: 0xc98915
-    hilited_candidate_back_color: 0xeeeeee
-    shadow_color: 0x4F000000
+  "style/color_scheme": purity_of_form_custom
