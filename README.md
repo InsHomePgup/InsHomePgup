@@ -5,14 +5,14 @@ I'm a passionate **Frontend Engineer** who enjoys crafting beautiful and efficie
 ## 🚀 About Me
 - 💻 I specialize in **HTML, CSS, JavaScript, TypeScript**
 - 🔥 Experienced with **Vue** and **Node.js**
-- 🛠️ I use **WebStorm** as my primary IDE
-- 📖 Love **reading, writing, and tinkering with PCs**
-- 🌱 Currently exploring **React, Nuxt, Next, and AI applications**
+- 🛠️ I use **WebStorm** and **VSCode** as my primary IDEs
+- 📖 Love **reading, writing, investing, and tinkering with PCs**
+- 🌱 Currently exploring **React,React Native, Nuxt, Next, Nest, Rust, Flutter and AI applications**
 
 ## 🛠️ Tech Stack
 - **Frameworks:** Unocss, Tailwindcss, Vue.js, Node.js,TypeORM,Midway.js,Hugo
 - **Tools & IDE:** WebStorm, Git, VsCode
-- **AI Coding Tools:** Claude Code, Codex, Gemini-cli
+- **AI Coding Tools:** Claude Code, Codex, Gemini
 - **Others:** REST APIs, Web Performance Optimization
 
 ## 📬 Get in Touch
