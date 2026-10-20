@@ -24,6 +24,7 @@
 	ss = status
 	sw = switch
 	re = remote
+	wt = worktree
 	unstage = reset HEAD
 	last = log -1
 [init]
